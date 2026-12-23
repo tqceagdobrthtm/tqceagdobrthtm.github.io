@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄影之友官网_摄影器材评测指南_影像创作社区</title>
+<meta name="description" content="摄影之友官网提供最新摄影器材评测、影像创作教程与摄影师访谈，涵盖相机、镜头、后期与旅拍内容，助力创作者提升拍摄表现。">
+<meta name="keywords" content="摄影之友官网,摄影器材评测,摄影教程,影像创作,相机选购,镜头推荐">
+<link rel="canonical" href="https://www.sheyingzhiyou.example/">
+<meta property="og:title" content="摄影之友官网_摄影器材评测指南_影像创作社区">
+<meta property="og:description" content="摄影器材评测、影像创作教程与摄影师访谈，记录每一次按下的闪光。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b3a8c;
+  --brand-2:#e8462f;
+  --brand-deep:#1a2358;
+  --accent:#f2b134;
+  --ink:#1e2331;
+  --muted:#5c6478;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,35,88,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* 顶部进度条 */
+#scrollBar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));z-index:120;transition:width .1s linear;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(43,58,140,.35);
+}
+.search-box{
+  flex:1 1 200px;min-width:160px;max-width:340px;
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem .9rem;background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(43,58,140,.14);}
+.search-box input{
+  border:none;outline:none;background:transparent;flex:1;min-width:0;
+  font-size:.92rem;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.nav-toggle{
+  display:none;font-size:1.5rem;line-height:1;padding:.1rem .45rem;
+  border:1px solid var(--line);border-radius:9px;color:var(--brand-deep);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;font-size:.93rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef0fa;color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* 通用容器 */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.1rem;}
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);
+  font-weight:700;margin-bottom:.35rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .5rem;color:var(--brand-deep);
+  line-height:1.3;
+}
+.section-head p{margin:0;color:var(--muted);max-width:64ch;}
+
+/* Hero */
+.hero{
+  position:relative;padding:4rem 0 3rem;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,177,52,.22),transparent 46%),
+    radial-gradient(circle at 12% 80%,rgba(232,70,47,.18),transparent 44%),
+    linear-gradient(160deg,#111a4a 0%,#25317c 52%,#3a2a6a 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 9px);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.25;margin:0 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{color:#dfe4ff;margin:0 0 1.5rem;max-width:52ch;font-size:1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.94rem;
+  transition:transform .16s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 8px 22px rgba(232,70,47,.38);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,70,47,.5);}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;
+  max-width:520px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.7rem .85rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--accent);line-height:1.2;}
+.hero-stats span{font-size:.78rem;color:#cfd6ff;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(0,0,0,.42);position:relative;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;bottom:0;left:0;right:0;padding:.7rem .9rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(9,12,32,.85));color:#e8ecff;
+}
+
+/* 数据带 */
+.ticker{
+  background:var(--brand-deep);color:#dfe4ff;padding:.85rem 0;font-size:.88rem;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+.ticker-inner{display:flex;gap:2.2rem;flex-wrap:wrap;justify-content:space-between;align-items:center;}
+.ticker strong{color:var(--accent);}
+
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);font-size:.86rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(43,58,140,.28);}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(27,35,88,.16);border-color:#c9d0ea;}
+.card-media{position:relative;overflow:hidden;background:#e9ecf6;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,35,88,.86);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.45;}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);}
+.card-meta{display:flex;align-items:center;gap:.75rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:#8890a8;flex-wrap:wrap;}
+.mini-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.3rem;
+  font-size:.8rem;color:var(--muted);padding:.2rem .55rem;border-radius:8px;
+  transition:background .2s,color .2s,transform .15s;
+}
+.mini-btn:hover{background:#eef0fa;color:var(--brand);}
+.mini-btn.liked{color:var(--brand-2);font-weight:700;}
+.mini-btn.saved{color:var(--accent);font-weight:700;}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-tip.show{display:block;}
+
+/* 教程步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px);}
+.step .num{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#4b5fc4);color:#fff;font-weight:800;
+  margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.86rem;color:var(--muted);}
+
+/* 人物访谈 */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(27,35,88,.14);}
+.person-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem;}
+.person-head img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #e5e9f7;}
+.person-head h3{margin:0;font-size:1rem;color:var(--brand-deep);}
+.person-head span{font-size:.8rem;color:var(--brand-2);font-weight:600;}
+.person blockquote{
+  margin:0 0 .9rem;padding-left:.8rem;border-left:3px solid var(--accent);
+  font-size:.9rem;color:#3a4159;font-style:italic;
+}
+.person p{margin:0;font-size:.86rem;color:var(--muted);}
+
+/* 数据表格 */
+.spec-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.9rem;}
+.spec-table caption{text-align:left;padding:.9rem 1rem;color:var(--muted);font-size:.85rem;background:#fbfcff;border-bottom:1px solid var(--line);}
+.spec-table th,.spec-table td{padding:.78rem .95rem;border-bottom:1px solid var(--line);text-align:left;}
+.spec-table th{background:#eef1fa;color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+.spec-table tr:last-child td{border-bottom:none;}
+.spec-table tr:hover td{background:#fafbff;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.95rem 1.1rem;text-align:left;font-weight:600;color:var(--brand-deep);font-size:.96rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f4f6fd;}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:.2rem 0 0;font-size:.9rem;color:var(--muted);}
+
+/* 订阅/评论 */
+.panel{
+  background:linear-gradient(135deg,#1a2358,#2f3d95 60%,#4a2f7a);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.panel h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+.panel p{margin:0 0 1.2rem;color:#d7dcff;font-size:.94rem;}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;outline:none;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#c3caf5;}
+.subscribe input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(242,177,52,.28);}
+.subscribe button{background:var(--accent);color:#20180a;font-weight:700;border-radius:999px;padding:.7rem 1.4rem;transition:transform .15s,background .2s;}
+.subscribe button:hover{transform:translateY(-2px);background:#ffc44d;}
+.form-msg{font-size:.84rem;color:#ffe6a6;min-height:1.2em;margin-top:.6rem;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(27,35,88,.94);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(43,58,140,.42);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* 页脚 */
+footer{background:#131a3d;color:#aeb6d8;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.87rem;}
+.foot-grid a:hover{color:var(--accent);}
+.foot-brand p{font-size:.87rem;color:#9aa3c7;max-width:36ch;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a93b8;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .panel{grid-template-columns:1fr;padding:1.8rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0;}
+  .main-nav a{padding:.6rem .8rem;}
+  .search-box{order:3;flex:1 1 100%;max-width:none;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .hero-stats{max-width:none;}
+  .steps{grid-template-columns:1fr;}
+  .spec-table{font-size:.82rem;}
+  .spec-table th,.spec-table td{padding:.6rem .65rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .ticker-inner{gap:1rem;font-size:.82rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="scrollBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="摄影之友官网 首页">
+      <span class="logo-mark">影</span>摄影之友官网
+    </a>
+    <div class="search-box" role="search">
+      <input id="siteSearch" type="search" placeholder="搜索器材、教程、摄影师…" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#reviews">器材评测</a></li>
+        <li><a href="#tutorials">摄影教程</a></li>
+        <li><a href="#people">摄影师访谈</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">用镜头记录世界，<em>摄影之友官网</em>陪你走完从器材到作品的全过程</h1>
+        <p class="hero-lead">这里是影像创作者共同的内容阵地：每周更新一手相机镜头评测、真实的后期流程拆解与一线摄影师访谈，帮助你把参数表变成画面表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reviews">查看本期评测 →</a>
+          <a class="btn btn-ghost" href="#tutorials">从基础教程开始</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>380+</b><span>在库器材实测记录</span></div>
+          <div><b>1200+</b><span>原创教程与经验文章</span></div>
+          <div><b>2016</b><span>品牌创办年份</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/syzy-hero/900/675" alt="摄影师在城市黄昏时分手持相机取景拍摄" loading="eager">
+        <figcaption>黄昏光线下的街头拍摄，是本期影像创作专题的起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <div class="wrap ticker-inner">
+      <span><strong>本站快讯</strong>　2026年冬季镜头更新名单已整理上线</span>
+      <span><strong>本期话题</strong>　弱光环境下如何兼顾高感与快门速度</span>
+      <span><strong>数据更新</strong>　2026年12月器材对比库已同步</span>
+    </div>
+  </div>
+
+  <section id="reviews" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">器材评测</span>
+        <h2 id="reviewTitle">摄影器材评测：把参数表拆成能读懂的画面结论</h2>
+        <p>每一次测评都在相同的测试流程下完成，包括暗光对焦、连拍稳定、色彩倾向与镜头边缘表现，让选购不再靠猜。可按分类筛选你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="评测内容筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="camera">相机机身</button>
+        <button class="chip" type="button" data-filter="lens">镜头</button>
+        <button class="chip" type="button" data-filter="light">灯光附件</button>
+        <button class="chip" type="button" data-filter="post">后期软件</button>
+      </div>
+
+      <div class="card-grid" id="reviewGrid">
+        <article class="card" data-cat="camera">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-cam1/640/400" alt="全画幅微单相机机身正面与液晶屏实拍" loading="lazy">
+            <span class="card-tag">相机机身</span>
+          </div>
+          <div class="card-body">
+            <h3>全画幅微单更新款：高感表现与续航的真实取舍</h3>
+            <p>在夜间街拍场景中，这块背照式传感器把噪点控制在了可控范围，但连拍缓存仍是它的短板。</p>
+            <div class="card-meta">
+              <span>评测组 · 12月1日</span>
+              <button class="mini-btn like-btn" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lens">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-lens/640/400" alt="大光圈定焦镜头装在相机上拍摄人像场景" loading="lazy">
+            <span class="card-tag">镜头</span>
+          </div>
+          <div class="card-body">
+            <h3>35mm 大光圈定焦横评：虚化之外的层次感</h3>
+            <p>焦外过渡、最近对焦距离与呼吸效应，才是这枚镜头在纪实题材中真正决定成败的部分。</p>
+            <div class="card-meta">
+              <span>评测组 · 11月26日</span>
+              <button class="mini-btn like-btn" type="button" data-count="96">♡ <span>96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-light/640/400" alt="摄影棚内使用柔光箱和LED灯为模特布光" loading="lazy">
+            <span class="card-tag">灯光附件</span>
+          </div>
+          <div class="card-body">
+            <h3>便携 LED 摄影灯实测：色温稳定性比亮度更重要</h3>
+            <p>连续工作三十分钟后的色偏数据，往往比标称功率更能说明一盏灯是否值得带出门。</p>
+            <div class="card-meta">
+              <span>器材频道 · 11月20日</span>
+              <button class="mini-btn like-btn" type="button" data-count="74">♡ <span>74</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="post">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-post/640/400" alt="电脑屏幕上进行照片色彩分级与曲线调整" loading="lazy">
+            <span class="card-tag">后期软件</span>
+          </div>
+          <div class="card-body">
+            <h3>RAW 工作流对比：从导入到成片的效率差异</h3>
+            <p>同样一百张旅拍素材，两款软件的批量处理速度与色彩还原倾向存在明显不同。</p>
+            <div class="card-meta">
+              <span>影像创作组 · 11月14日</span>
+              <button class="mini-btn like-btn" type="button" data-count="61">♡ <span>61</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camera">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-cam2/640/400" alt="复古造型旁轴相机放在木质桌面上" loading="lazy">
+            <span class="card-tag">相机机身</span>
+          </div>
+          <div class="card-body">
+            <h3>紧凑型相机回归：一台随身机该具备什么</h3>
+            <p>在街头纪实场景里，体积与快门响应速度通常比画质曲线上的微小明暗差别更影响成功率。</p>
+            <div class="card-meta">
+              <span>评测组 · 11月8日</span>
+              <button class="mini-btn like-btn" type="button" data-count="88">♡ <span>88</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lens">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/syzy-lens2/640/400" alt="长焦变焦镜头拍摄远山与飞鸟画面" loading="lazy">
+            <span class="card-tag">镜头</span>
+          </div>
+          <div class="card-body">
+            <h3>长焦变焦的防抖标称与实际手持下限</h3>
+            <p>把焦距拉到最远端时，防抖档位的宣称值会在真实手持拍摄中打折扣，我们用三组场景验证。</p>
+            <div class="card-meta">
+              <span>器材频道 · 10月30日</span>
+              <button class="mini-btn like-btn" type="button" data-count="53">♡ <span>53</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关内容，试试更换关键词，例如“镜头”“机身”“后期”。</p>
+    </div>
+  </section>
+
+  <section id="tutorials" style="background:#fff;" aria-labelledby="tutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">摄影教程</span>
+        <h2 id="tutTitle">摄影教程：把一次拍摄拆成四个可复用的动作</h2>
+        <p>从读懂光线到完成成片，影像创作并不依赖复杂技巧，而依赖稳定的流程。下面四步是本站在大量实拍案例中反复验证的骨架。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>先看光，再构图</h3>
+          <p>观察主光方向与色温，决定人物站位与相机角度。光线方向错乱时，再好的构图也会显得平淡。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>确定叙事重心</h3>
+          <p>一张照片只讲一件事。拍摄前用一句话描述你想要的画面，再反推焦段与光圈，避免现场犹豫。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>稳定曝光与色彩</h3>
+          <p>优先保住高光细节，使用 RAW 记录以便后期调整；白平衡尽量在拍摄时接近目标氛围。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>以成片心态拍摄</h3>
+          <p>拍摄时预留裁切空间与画幅比例，后期减少大幅翻转，让色调服务于主题而不是修饰瑕疵。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;">
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);">
+          <img src="https://picsum.photos/seed/syzy-tut/900/520" alt="教学场景中摄影师向学员讲解相机操作与构图" loading="lazy">
+        </figure>
+        <div>
+          <h3 style="margin:0 0 .6rem;color:var(--brand-deep);">影像创作的三条务实建议</h3>
+          <p style="margin:0 0 .6rem;color:var(--muted);">第一，限制一次出行的器材数量，强制自己在有限条件下寻找变化；第二，为同一场景设定三种光线时段进行对比拍摄；第三，每周挑选一张成片复盘拍摄参数与情绪来源。</p>
+          <p style="margin:0;color:var(--muted);">这些方法在摄影之友官网的长期课程中已有大量学员实践，它们不依赖昂贵器材，却真正影响作品完成度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">摄影师访谈</span>
+        <h2 id="peopleTitle">摄影师访谈：他们如何在真实约束里完成创作</h2>
+        <p>每一场采访都从具体项目出发，聊器材选择、时间压力与风格形成，而不是空泛的灵感叙述。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <div class="person-head">
+            <img src="https://picsum.photos/seed/syzy-p1/120/120" alt="纪实摄影师林岸的户外工作照" loading="lazy">
+            <div>
+              <h3>林岸</h3>
+              <span>纪实摄影师 · 十年城市记录</span>
+            </div>
+          </div>
+          <blockquote>“街头不会等你准备好，所以我更相信一台反应快的相机，而不是参数最漂亮的那台。”</blockquote>
+          <p>他把器材评测看作工具检验：只关心在真实环境中能否稳定拿到画面。本次访谈中，他分享了弱光街拍的曝光取舍经验。</p>
+        </article>
+
+        <article class="person">
+          <div class="person-head">
+            <img src="https://picsum.photos/seed/syzy-p2/120/120" alt="自然风光摄影师苏遥在野外拍摄的工作照" loading="lazy">
+            <div>
+              <h3>苏遥</h3>
+              <span>风光摄影师 · 高原长期项目</span>
+            </div>
+          </div>
+          <blockquote>“电池和存储比镜头更重要，因为在无人区里，坏掉一个环节就等于整趟拍摄作废。”</blockquote>
+          <p>她常年在外拍摄长线项目，对器材的可靠性要求接近苛刻，习惯在出发前做完整的备份与续航规划。</p>
+        </article>
+
+        <article class="person">
+          <div class="person-head">
+            <img src="https://picsum.photos/seed/syzy-p3/120/120" alt="商业人像摄影师邓川在影棚内的工作照" loading="lazy">
+            <div>
+              <h3>邓川</h3>
+              <span>商业人像摄影师 · 影棚布光</span>
+            </div>
+          </div>
+          <blockquote>“客户看的是成片情绪，不是我的布光图。所以我愿意把布光做简单，把沟通做充分。”</blockquote>
+          <p>他的棚拍经验强调沟通与预演，经常在正式开拍前先用现场光拍摄数张，判断人物与背景的关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">选购指南</span>
+        <h2 id="guideTitle">相机选购与镜头推荐：按用途匹配，而不是按价格排序</h2>
+        <p>下表整理了不同拍摄需求下的器材侧重方向，帮助初次选购或升级的用户快速缩小范围。</p>
+      </div>
+      <table class="spec-table">
+        <caption>2026 年 12 月更新的器材选购参考表</caption>
+        <thead>
+          <tr>
+            <th scope="col">拍摄需求</th>
+            <th scope="col">机身侧重</th>
+            <th scope="col">镜头建议</th>
+            <th scope="col">注意事项</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>日常街头纪实</td>
+            <td>响应快、体积小、高感可用</td>
+            <td>35mm 或 50mm 定焦</td>
+            <td>关掉多余提示音，注意快门震动</td>
+          </tr>
+          <tr>
+            <td>人像与棚拍</td>
+            <td>色彩还原稳定、支持外拍供电</td>
+            <td>85mm 人像定焦</td>
+            <td>优先配置柔光附件而非额外机身</td>
+          </tr>
+          <tr>
+            <td>风光与行程</td>
+            <td>防尘防滴、续航持久</td>
+            <td>广角变焦加中长焦</td>
+            <td>带上备用电池与可靠三脚架</td>
+          </tr>
+          <tr>
+            <td>视频与短片</td>
+            <td>散热良好、支持高码率录制</td>
+            <td>变焦镜头加稳定器</td>
+            <td>提前确认存储卡写入速度</td>
+          </tr>
+          <tr>
+            <td>入门学习</td>
+            <td>操控直观、取景器清晰</td>
+            <td>一支标准变焦即可</td>
+            <td>先熟悉曝光三要素再扩展器材</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:1.2rem;color:var(--muted);">选购前建议把预算分成机身、镜头与附件三部分，附件往往被低估，却直接决定拍摄时的实际体验。这也是摄影之友官网评测长期强调的原则：器材评测的意义，是让每一笔支出都对应真实的使用场景。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">新手最常问的六个问题</h2>
+        <p>点击问题即可展开答案，内容会随季度更新。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一台相机应该买全画幅吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不必。画幅影响景深与高感，但影响成片的说服力更弱。若预算有限，把钱分给一支好镜头与拍摄机会，往往回报更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">定焦与变焦怎么选？<span class="sign">+</span></button>
+          <div class="faq-a"><p>定焦适合风格稳定、光线可预期的题材；变焦适合行程不确定、需要快速应变的场景。初学阶段建议先用变焦弄清自己常用焦段，再据此选择定焦。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">RAW 和 JPEG 需要同时记录吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>如果存储空间充足，可以同时记录，方便快速出图与后续精修。日常练手建议只记录 RAW，强制自己完成后期的完整流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">摄影之友官网的评测数据如何保证一致？<span class="sign">+</span></button>
+          <div class="faq-a"><p>所有器材在相同光源、相同机位与固定参数下测试，重复三组取中间值，并公开测试环境说明，便于读者自行复现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜间拍摄噪点太多怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>优先提升进光量而不是一味拉高感光度。可以适当降低快门速度并借助稳定支撑，或使用大光圈镜头，同时注意保留高光层次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何投稿自己的作品或创作经历？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在页面下方订阅栏留下邮箱，我们会把投稿入口与选题说明发送给你。稿件需包含拍摄背景、器材清单与成片原图。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="subTitle">订阅影像创作周报</h2>
+          <p>每周一封邮件，包含本周器材评测要点、拍摄技巧与投稿入口，不发送无关推广内容。</p>
+          <div class="subscribe">
+            <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" aria-label="邮箱地址">
+            <button type="button" id="subBtn">立即订阅</button>
+          </div>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.24);">
+          <img src="https://picsum.photos/seed/syzy-sub/760/480" alt="摄影之友官网的影像创作周报与器材评测内容展示" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>摄影之友官网</h3>
+        <p>专注器材评测、摄影教程与影像创作社区，用可验证的内容帮助创作者做出更好的照片。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#reviews">器材评测</a></li>
+          <li><a href="#tutorials">摄影教程</a></li>
+          <li><a href="#people">摄影师访谈</a></li>
+          <li><a href="#guide">相机选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#reviews">镜头推荐</a></li>
+          <li><a href="#tutorials">弱光拍摄</a></li>
+          <li><a href="#guide">入门器材</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#subTitle">订阅周报</a></li>
+          <li><a href="javascript:void(0)" id="copyLink">复制本页链接</a></li>
+          <li><a href="javascript:void(0)" id="shareLink">分享给影友</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 摄影之友官网　内容更新至 2026年12月</span>
+      <span>影像创作 · 器材评测 · 摄影教程</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.sheyingzhiyou.example/#website",
+      "name":"摄影之友官网",
+      "url":"https://www.sheyingzhiyou.example/",
+      "description":"摄影之友官网提供摄影器材评测、影像创作教程与摄影师访谈，覆盖相机、镜头、后期与旅拍内容。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.sheyingzhiyou.example/#org",
+      "name":"摄影之友官网",
+      "url":"https://www.sheyingzhiyou.example/",
+      "foundingDate":"2016",
+      "description":"面向影像创作者的器材评测与摄影教程平台。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      document.querySelectorAll('.main-nav a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#reviewGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 站内搜索 */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = input.value.trim().toLowerCase();
+    if(!kw){
+      showToast('请输入要搜索的关键词');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(visible > 0){
+      showToast('找到 ' + visible + ' 条与“' + input.value.trim() + '”相关的内容');
+      document.getElementById('reviews').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('暂未找到相关内容，可尝试“镜头”“机身”“后期”');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      span.textContent = now;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这篇内容' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subBtn = document.getElementById('subBtn');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  subBtn.addEventListener('click', function(){
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，我们将发送投稿入口与周报。';
+      subMsg.style.color = '#ffb3a3';
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期摄影之友官网周报将发送至 ' + val;
+    subMsg.style.color = '#ffe6a6';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({title:'摄影之友官网', url:window.location.href}).then(function(){ showToast('分享已发出'); }, function(){ showToast('已取消分享'); });
+    }else{
+      showToast('可点击页脚“复制本页链接”分享给影友');
+    }
+  });
+
+  /* 回到顶部 + 进度条 */
+  var toTop = document.getElementById('toTop');
+  var bar = document.getElementById('scrollBar');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var height = h.scrollHeight - h.clientHeight;
+    bar.style.width = (height > 0 ? (scrolled / height) * 100 : 0) + '%';
+    toTop.classList.toggle('show', scrolled > 420);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
